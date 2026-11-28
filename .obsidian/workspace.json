@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "58635d40072d48b8",
+        "id": "75a467b92d45f756",
         "type": "tabs",
         "children": [
           {
-            "id": "d57a7c4c45fcf48a",
+            "id": "6bdf1132e0ac8205",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "22 - Web Attacks/04 - XXE.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "04 - XXE"
             }
           }
         ]
@@ -92,8 +96,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 301.5,
-    "collapsed": true
+    "width": 301.5
   },
   "right": {
     "id": "39f9239001c8b1c0",
@@ -227,8 +230,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d57a7c4c45fcf48a",
+  "active": "6bdf1132e0ac8205",
   "lastOpenFiles": [
+    "22 - Web Attacks/04 - XXE.md",
+    "02 - Network Enumeration with Nmap/2 - Host Discovery.md",
+    "11 - Pivoting, Tunneling, and Port Forwarding/2 - Choosing the Dig Site & Starting Our Tunnel.md",
     "22 - Web Attacks/03 - IDOR.md",
     "22 - Web Attacks/images/Insecure API.png",
     "22 - Web Attacks/images/bypassing encoded references.png",
@@ -271,8 +277,6 @@
     "19 - File Inclusion",
     "18 - Cross-Site Scripting (XSS)",
     "17 - SQLMap Essentials/04 - Advanced SQLMap Usage.md",
-    "17 - SQLMap Essentials/03 - Database Enumeration.md",
-    "16 - SQL Injection Fundamentals/02 - Exploitation.md",
     "17 - SQLMap Essentials"
   ]
 }
