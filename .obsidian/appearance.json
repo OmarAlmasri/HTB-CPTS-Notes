@@ -3,5 +3,7 @@
   "theme": "system",
   "cssTheme": "Things",
   "enabledCssSnippets": [],
-  "showRibbon": true
+  "showRibbon": true,
+  "textFontFamily": "JetBrainsMono Nerd Font Mono",
+  "interfaceFontFamily": "JetBrainsMono Nerd Font Mono"
 }

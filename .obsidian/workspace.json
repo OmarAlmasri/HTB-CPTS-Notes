@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "75a467b92d45f756",
+        "id": "f0a0303d98cb4af1",
         "type": "tabs",
         "children": [
           {
-            "id": "6bdf1132e0ac8205",
+            "id": "31e3bc571ec4dddc",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -230,9 +230,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6bdf1132e0ac8205",
+  "active": "31e3bc571ec4dddc",
   "lastOpenFiles": [
+    "16 - SQL Injection Fundamentals/02 - Exploitation.md",
     "22 - Web Attacks/04 - XXE.md",
+    "02 - Network Enumeration with Nmap/1 - Introduction to Nmap.md",
+    "21 - Command Injections/01 - Exploitation.md",
+    "16 - SQL Injection Fundamentals/01 - SQL Injections.md",
+    "README.md",
+    "22 - Web Attacks/images/XXE - Identify - 2.png",
+    "22 - Web Attacks/images/XXE - Identifying - 1.png",
     "02 - Network Enumeration with Nmap/2 - Host Discovery.md",
     "11 - Pivoting, Tunneling, and Port Forwarding/2 - Choosing the Dig Site & Starting Our Tunnel.md",
     "22 - Web Attacks/03 - IDOR.md",
@@ -246,9 +253,7 @@
     "22 - Web Attacks/images/FileManager.png",
     "22 - Web Attacks/01 - Introduction.md",
     "22 - Web Attacks",
-    "README.md",
     "21 - Command Injections/02 - Filter Evasion.md",
-    "21 - Command Injections/01 - Exploitation.md",
     "21 - Command Injections/images",
     "21 - Command Injections/images/cmdinj_filters_commands_6.jpg",
     "04 - Information Gathering - Web/6 - Automating Recon.md",
@@ -268,15 +273,10 @@
     "19 - File Inclusion/02 - File Disclosures.md",
     "20 - File Upload Attacks",
     "19 - File Inclusion/01 - Introduction.md",
-    "19 - File Inclusion/Images/Apache Access Log Inclusion.png",
     "Walkthrough.md",
-    "Pasted image 20260920204412.png",
-    "18 - Cross-Site Scripting (XSS)/01 - XSS Basics.md",
-    "18 - Cross-Site Scripting (XSS)/02 - XSS Attacks.md",
     "19 - File Inclusion/Images",
     "19 - File Inclusion",
     "18 - Cross-Site Scripting (XSS)",
-    "17 - SQLMap Essentials/04 - Advanced SQLMap Usage.md",
     "17 - SQLMap Essentials"
   ]
 }
