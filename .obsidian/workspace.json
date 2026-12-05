@@ -96,7 +96,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 301.5
+    "width": 301.5,
+    "collapsed": true
   },
   "right": {
     "id": "39f9239001c8b1c0",
@@ -232,6 +233,7 @@
   },
   "active": "31e3bc571ec4dddc",
   "lastOpenFiles": [
+    "22 - Web Attacks/images/XXE - CDATA Advanced File Disclosure.png",
     "16 - SQL Injection Fundamentals/02 - Exploitation.md",
     "22 - Web Attacks/04 - XXE.md",
     "02 - Network Enumeration with Nmap/1 - Introduction to Nmap.md",
@@ -273,7 +275,6 @@
     "19 - File Inclusion/02 - File Disclosures.md",
     "20 - File Upload Attacks",
     "19 - File Inclusion/01 - Introduction.md",
-    "Walkthrough.md",
     "19 - File Inclusion/Images",
     "19 - File Inclusion",
     "18 - Cross-Site Scripting (XSS)",
