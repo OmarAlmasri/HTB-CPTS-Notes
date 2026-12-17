@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "0ccfe8fa4d22a197",
+        "id": "278a0ffc3c2618da",
         "type": "tabs",
         "children": [
           {
-            "id": "fc48ef39700cf650",
+            "id": "2ece2d8e0f4157c1",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "23 - Attacking Common Applications/01 - Setting the Stage.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "01 - Setting the Stage"
             }
           }
         ]
@@ -226,16 +230,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4562b081c7321d04",
+  "active": "2ece2d8e0f4157c1",
   "lastOpenFiles": [
+    "23 - Attacking Common Applications/01 - Setting the Stage.md",
+    "22 - Web Attacks/04 - XXE.md",
+    "README.md",
+    "23 - Attacking Common Applications",
     "22 - Web Attacks/images/OOB XXE.png",
     "22 - Web Attacks/images/XXE - CDATA Advanced File Disclosure.png",
     "16 - SQL Injection Fundamentals/02 - Exploitation.md",
-    "22 - Web Attacks/04 - XXE.md",
     "02 - Network Enumeration with Nmap/1 - Introduction to Nmap.md",
     "21 - Command Injections/01 - Exploitation.md",
     "16 - SQL Injection Fundamentals/01 - SQL Injections.md",
-    "README.md",
     "22 - Web Attacks/images/XXE - Identify - 2.png",
     "22 - Web Attacks/images/XXE - Identifying - 1.png",
     "02 - Network Enumeration with Nmap/2 - Host Discovery.md",
@@ -253,7 +259,6 @@
     "22 - Web Attacks",
     "21 - Command Injections/02 - Filter Evasion.md",
     "21 - Command Injections/images",
-    "21 - Command Injections/images/cmdinj_filters_commands_6.jpg",
     "04 - Information Gathering - Web/6 - Automating Recon.md",
     "04 - Information Gathering - Web/5 - Search Engine Discovery.md",
     "04 - Information Gathering - Web/4 - Crawling.md",
@@ -272,7 +277,6 @@
     "19 - File Inclusion/01 - Introduction.md",
     "19 - File Inclusion/Images",
     "19 - File Inclusion",
-    "18 - Cross-Site Scripting (XSS)",
-    "17 - SQLMap Essentials"
+    "18 - Cross-Site Scripting (XSS)"
   ]
 }
