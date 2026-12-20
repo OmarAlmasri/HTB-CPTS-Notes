@@ -55,30 +55,4 @@ eyewitness --web -x web_discovery.xml -d inlanefreight_eyewitness
 cat web_discovery.xml | ./aquatone -nmap
 ```
 
----
-# WordPress - Discovery & Enumeration
-## Discovery/Footprinting
-There are five types of users on a standard WordPress installation.
-
-1. **Administrator:** This user has access to administrative features within the website. This includes adding and deleting users and posts, as well as editing source code.
-2. **Editor:** An editor can publish and manage posts, including the posts of other users.
-3. **Author:** They can publish and manage their own posts.
-4. **Contributor:** These users can write and manage their own posts but cannot publish them.
-5. **Subscriber:** These are standard users who can browse posts and edit their profiles.
-
-## Enumeration
-
-WordPress sites can be identified by looking at the page source.
-
-```sh
-curl -s http://blog.inlanefreight.local | grep WordPress
-```
-
-```sh
-curl -s http://blog.inlanefreight.local/ | grep themes
-```
-
-```sh
-curl -s http://blog.inlanefreight.local/ | grep plugins
-```
 
